@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css">
+    <title>Test RevoU Bootcamp</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <!-- NAME MODAL -->
+    <div id="name-modal" class="name-modal" aria-hidden="false">
+      <form id="name-form" class="name-form" onsubmit="saveName(event)">
+        <label for="visitor-name">What's your name?</label>
+        <input id="visitor-name" name="visitorName" type="text" placeholder="Your name" required />
+        <button type="submit">Start</button>
+      </form>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <img src="images/logo_rob.png" class="logo" alt="Logo" />
+      
+      <!-- Tombol hamburger (tampil di mobile) -->
+      <button class="menu-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+        <span class="hamburger"></span>
+      </button>
+
+      <div class="menu">
+        <a href="#home" onclick="scrollToSection('home')">Home</a>
+        <a href="#profile" onclick="scrollToSection('profile')">Our Profile</a>
+        <a href="#porto" onclick="scrollToSection('porto')">Portofolio</a>
+        <a href="#message" onclick="scrollToSection('message')">Message Us</a>
+      </div>
+    </nav>
+
+    <!-- CONTAINER UTAMA -->
+    <div class="container">
+      
+      <!-- ==================== HOME SECTION ==================== -->
+      <section id="home" >
+        <div class="homepage">
+          <div class="img-box">
+            <div class="cake1"></div>
+            <h1 class="main-judul">Kaia Bakery</h1>
+            <h2 class="welcome-text" id="welcome-text">Hi Harfi, Welcome To Kaia Bakery</h2>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROFILE SECTION ==================== -->
+      <section id="profile" >
+        <div class="profile-sec">
+          <h1>Our Profile</h1>
+          <div class="profile-content">
+            
+            <!-- About -->
+            <div class="about">
+              <h2>About Kaia Bakery</h2>
+              <p>Kaia Bakery was born from a deep love for the art of traditional breadmaking, combined with a touch of modern innovation. Starting from a small kitchen filled with the aroma of fresh butter and wheat, we have grown into a destination for those who value quality in every bite. The name "Kaia" reflects our philosophy of pure simplicity and passion. We believe that the best bread comes from carefully selected ingredients without artificial preservatives. Each of our products is processed using artisanal techniques, ensuring perfect texture and authentic flavor. At Kaia Bakery, we don't just sell bread; we serve the warmth of home and small joys to accompany your days.</p>
+            </div>
+            
+            <!-- Vision & Mission -->
+            <div class="vision-mission-section">
+              <div class="vision-mission">
+                <h2>Vision & Mission</h2>
+                <h3>Vision:</h3>
+                <p>To be the leading bakery that brings joy and comfort to every home through our artisanal bread and pastries.</p>
+                <h3>Mission:</h3>
+                <ul>
+                  <li>- To use only the finest natural ingredients in all our products.</li>
+                  <li>- To innovate while preserving traditional baking techniques.</li>
+                  <li>- To create a welcoming environment for our customers.</li>
+                  <li>- To contribute positively to our community through sustainable practices.</li>
+                </ul>
+              </div>
+            </div>
+            
+            <!-- Decorative Elements -->
+            <div class="pancake-left"></div>
+            <div class="pancake-right"></div>
+          </div>
+        </div>
+      </section>
+            
+      <!-- ==================== PORTFOLIO SECTION ==================== -->
+      <section id="porto" >
+        
+        <!-- Header Section -->
+        <div class="products-header">
+          <span class="subtitle">Portofolio</span>
+          <h1 class="main-title">Special Bakery Products</h1>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+          
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/croissant.jpg" alt="Croissant">
+            </div>
+            <h3 class="product-name">Croissant</h3>
+            <div class="product-price">
+              <span class="current-price">Rp20,000</span>
+              <span class="old-price">Rp25,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/cinnamon-roll.jpg" alt="Cinnamon Roll">
+            </div>
+            <h3 class="product-name">Cinnamon Roll</h3>
+            <div class="product-price">
+              <span class="current-price">Rp25,000</span>
+              <span class="old-price">Rp30,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/waffle.jpg" alt="Waffle">
+            </div>
+            <h3 class="product-name">Waffle</h3>
+            <div class="product-price">
+              <span class="current-price">Rp30,000</span>
+              <span class="old-price">Rp45,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/pound-cake.jpg" alt="Pound Cake">
+            </div>
+            <h3 class="product-name">Pound Cake</h3>
+            <div class="product-price">
+              <span class="current-price">Rp50,000</span>
+              <span class="old-price">Rp65,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/chocolate-chip-cookie.jpg" alt="Chocolate Chip Cookie">
+            </div>
+            <h3 class="product-name">Chocolate Chip Cookie</h3>
+            <div class="product-price">
+              <span class="current-price">Rp20,000</span>
+              <span class="old-price">Rp30,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 6 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/danish-pstry.jpg" alt="Danish Pastry">
+            </div>
+            <h3 class="product-name">Danish Pastry</h3>
+            <div class="product-price">
+              <span class="current-price">Rp25,000</span>
+              <span class="old-price">Rp30,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 7 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/chocolate-cake.jpg" alt="Chocolate Cake">
+            </div>
+            <h3 class="product-name">Chocolate Cake</h3>
+            <div class="product-price">
+              <span class="current-price">Rp20,000</span>
+              <span class="old-price">Rp25,000</span>
+            </div>
+          </div>
+
+          <!-- Product Card 8 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/apple-pie.jpg" alt="Apple Pie">
+            </div>
+            <h3 class="product-name">Apple Pie</h3>
+            <div class="product-price">
+              <span class="current-price">Rp20,000</span>
+              <span class="old-price">Rp25,000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MESSAGE SECTION ==================== -->
+      <section id="message" >
+        <div class="m-section">
+          <h1>Message Us</h1>
+          <div class="form-container">
+            
+            <!-- Form Left -->
+            <form id="messageForm" class="form-left">
+              <div class="form-group">
+                <label for="name">Nama</label>
+                <span>:</span>
+                <input type="text" id="name" name="name" placeholder="Nama" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="date">Tanggal Lahir</label>
+                <span>:</span>
+                <input type="date" id="date" name="date" value="2023-04-02" required>
+              </div>
+              
+              <div class="form-group">
+                <label>Jenis Kelamin</label>
+                <span>:</span>
+                <div class="radio-group">
+                  <input type="radio" id="male" name="gender" value="Laki-Laki" checked>
+                  <label for="male">Laki-Laki</label>
+                  <input type="radio" id="female" name="gender" value="Perempuan">
+                  <label for="female">Perempuan</label>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="message-text">Pesan</label>
+                <span>:</span>
+                <textarea id="message-text" name="message" placeholder="Pesan" required></textarea>
+              </div>
+              
+              <button type="submit" class="submit-btn">Submit</button>
+            </form>
+            
+            <!-- Form Right - Output Box -->
+            <div class="form-right">
+              <div class="output-header">Your Submitted Data</div>
+              <div class="output-box">
+                <p><strong>Current time</strong> : </p>
+                <p><strong>Nama</strong> : </p>
+                <p><strong>Tanggal Lahir</strong> : </p>
+                <p><strong>Jenis Kelamin</strong> : </p>
+                <p><strong>Pesan</strong> : </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+    <!-- END CONTAINER -->
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="footer-content">
+        
+        <!-- Kolom 1: About -->
+        <div class="footer-column">
+          <h3>About Us</h3>
+          <p>Ini adalah website latihan pertama yang dibuat oleh Triyas. Terima kasih telah berkunjung!</p>
+        </div>
+        
+        <!-- Kolom 2: Quick Links -->
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <p><a href="#home" onclick="scrollToSection('home')">Home</a></p>
+          <p><a href="#profile" onclick="scrollToSection('profile')">Our Profile</a></p>
+          <p><a href="#porto" onclick="scrollToSection('porto')">Portofolio</a></p>
+          <p><a href="#message" onclick="scrollToSection('message')">Message Us</a></p>
+        </div>
+        
+        <!-- Kolom 3: Contact -->
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <p>Email: triyas@example.com</p>
+          <p>Phone: +62 123 4567 890</p>
+          <p>Location: Surabaya, Indonesia</p>
+          
+          <!-- Social Media Icons -->
+          <div class="social-icons">
+            <a href="#" title="Facebook">📘</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Twitter">🐦</a>
+            <a href="#" title="LinkedIn">💼</a>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Triyas's Website. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

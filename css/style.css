@@ -1,0 +1,969 @@
+@import url('https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+  background-color: #fff7e3;
+}
+
+.main-judul {
+  font-family: "Poetsen One", sans-serif;
+  font-weight: 400;
+  font-size: 5.5rem;
+  color: #FF4646;
+  text-shadow: #fdd8d8;
+  font-style: normal;
+  position: relative; 
+  left: 180px;
+  top: 150px;
+}
+
+.welcome-text {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.5rem;
+  color: #945034;
+  margin: 2rem 0;
+  position: relative; 
+  left: 100px;
+  bottom: 10px;
+}
+.container {
+  width: 100%;
+  max-width: 1366px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background: #fff7e3;
+
+  
+}
+
+.logo {
+  width: 200px;
+  height: 100px;
+  
+}
+
+.menu {
+  display: flex;
+  border: 1px solid #945034;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.menu a {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #333;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+.menu a:hover {
+  color: #FF9A9A;
+}
+
+.menu a.active {
+  /* color: #FF4646;
+  font-weight: bold;
+  border-bottom: 3px solid #FF4646; */
+  color: #ff6b6b; /* Sesuaikan dengan tema Kaia Bakery */
+  border-bottom: 2px solid #ff6b6b;
+  font-weight: bold;
+}
+
+/* Animasi fade in untuk halaman */
+.page {
+  display: none;
+  animation: fadeIn 0.4s ease-in;
+}
+.page.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.menu a:last-child {
+  border-right: none;
+}
+
+
+/* BOX BESAR */
+.homepage {
+  width: 100%; /* Full width */
+  height: calc(100vh - 80px);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.img-box {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 100px;
+
+}
+
+.cake1 {
+  position: absolute;
+  width: 400px;
+  height: 500px;
+  background-image: url('../images/cake1.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  animation: floatCake 6s ease-in-out infinite;
+  left: 20px;
+  top: 200px;
+}
+
+@keyframes floatCake {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.img-box h2 {
+  font-size: 1.3rem;
+  color: #945034;
+  margin: 2rem 0;
+  margin-top: 150px;
+  overflow: visible;
+  white-space: normal;
+  border-right: none;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fadeInUp 800ms ease-out forwards;
+  animation-delay: 300ms;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+/* replace typing/blink keyframes with smooth fade-in */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  
+
+
+.profile-sec {
+  padding: 50px 40px;
+
+}
+.profile-sec h1 {
+  font-family: 'Georgia', serif;
+  color: #FF4646;
+  margin: 15px 0;
+  font-size: 3.0rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  position: center;
+}
+.profile-sec h2 {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.profile-sec {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 50px 40px;
+  padding-top: 100px;
+  background-color: #fff7e3;
+}
+
+.profile-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.about h2 {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 25px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+.about {
+  font-family: "Noto Sans", sans-serif;
+
+  background-color: #FFDDAB;
+  padding: 20px;
+  border-radius: 8px;
+  grid-column: 1;
+  grid-row: 1;
+}
+.vision-mission-section {
+  position: relative;
+  background-color: rgba(249, 190, 190, 0.8);
+  padding: 20px;
+  border-radius: 8px;
+  grid-column: 2;
+  grid-row: 2;
+  justify-self: end;
+  align-self: end;
+  margin-top: 0;
+}
+.vision-mission h2 {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  font-size: 25px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+.vision-mission h3 {
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-size: 16px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+.vision-mission p 
+{
+  font-family: "Noto Sans", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.vision-mission li {
+  font-family: "Noto Sans", sans-serif;
+  margin-left: 12px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.0;
+}
+
+/* Decorative Pancake Elements */
+.pancake-left {
+    position: absolute;
+  width: 400px;
+  height: 500px;
+  background-image: url('../images/pancake-left.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  animation: floatPancake 6s ease-in-out infinite;
+}
+
+.pancake-right {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background-image: url('../images/pancake-right.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  animation: floatPancake 6s ease-in-out infinite;
+ 
+}
+
+.pancake-left {
+  left: 80px;
+  bottom: -100px;
+  
+}
+
+.pancake-right {
+  right: 30px;
+  top: 200px;
+
+  transform: scaleX(-1);
+}
+@keyframes floatPancake {
+  0%, 100% {
+    transform: translateY(0) scaleX(-1);
+    
+  }
+  50% {
+    transform: translateY(-20px) scaleX(-1);
+    
+  }
+}
+
+/* ================================
+   PRODUCTS PAGE STYLING
+================================ */
+
+/* Page Container */
+#porto {
+  padding: 60px 20px;
+  background-color: #fdd8d8;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Header Section */
+.products-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.subtitle {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: #999;
+  background-color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c2c2c;
+  margin: 15px 0;
+  font-family: "Georgia", serif;
+}
+
+/* Products Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Product Card */
+.product-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image */
+.product-image {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Product Name */
+.product-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-bottom: 15px;
+}
+
+/* Product Price */
+.product-price {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.current-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #d4a574;
+}
+
+.old-price {
+  font-size: 0.95rem;
+  color: #999;
+  text-decoration: line-through;
+}
+
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+  
+  .main-title {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile Large */
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .main-title {
+    font-size: 1.8rem;
+  }
+  
+  .product-card {
+    padding: 20px 15px;
+  }
+  
+  .product-image {
+    height: 150px;
+  }
+}
+
+/* Mobile Small */
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+
+  .main-judul {
+    font-size: 2.5rem;
+    left: 60px;
+    top: 100px;
+  }
+  .welcome-text {
+    font-size: 0.5rem;
+    left: 50px;
+    bottom: 5px;
+  }
+  .main-title {
+    font-size: 1.5rem;
+  }
+
+  .cake1 {
+    width: 100px;
+    height: 180px;
+    left: 10px;
+    top: 150px;
+  }
+  .pancake-left,
+  .pancake-right {
+    display: none;
+  }
+}
+
+.m-section {
+
+  padding: 50px 40px;
+  margin-top: 50px;
+}
+
+.m-section h1 {
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  font-size: 3.0rem;
+  margin-left: 40px;
+  margin-bottom: 30px;
+ 
+}
+
+.form-container {
+  display: flex;
+  gap: 40px;
+  padding: 0 40px;
+}
+
+.form-left {
+  flex: 1;
+  max-width: 500px;
+}
+
+.form-right {
+  flex: 1;
+}
+
+.form-group {
+  font-family: noto-sans, sans-serif;
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.form-group label {
+  width: 120px;
+  padding-top: 8px;
+  font-size: 14px;
+}
+
+.form-group span {
+  padding-top: 8px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #945034;
+  border-radius: 4px;
+  font-family: noto-sans, sans-serif;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.radio-group input[type="radio"] {
+  margin-right: 5px;
+}
+
+.radio-group label {
+  width: auto;
+  padding-top: 0;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #fdd8d8;
+  border: 1px solid #945034;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.output-box {
+  border-radius: 4px;
+  border: 1px solid #945034;
+  padding: 20px;
+  background-color: #fdd8d8;
+  opacity: 0.9;
+  min-height: 200px;
+}
+
+.output-box p {
+  margin: 10px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* name modal */
+.name-modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.5);
+  z-index: 2000;
+}
+.name-modal .name-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 280px;
+  max-width: 90%;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.name-form label { display:block; margin-bottom:8px; color:#333; }
+.name-form input {
+  width: 100%;
+  padding: 8px 10px;
+  margin: 8px 0 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+.name-form button {
+  background: #945034;
+  color: #fff;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media (max-width:480px){
+  .name-modal .name-form { padding:16px; }
+}
+
+/* ========================================
+   RESPONSIVE - TABLET (768px ke bawah)
+   ======================================== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  .menu {
+    width: 100%;
+  }
+
+  .menu a {
+    padding: 8px 15px;
+    font-size: 14px;
+    flex: 1;
+    text-align: center;
+  }
+
+  .homepage {
+    height: 400px;
+  }
+
+  .img-box {
+    padding-top: 60px;
+  }
+
+  .img-box h2 {
+    font-size: 1rem;
+    margin-top: 200px;
+  }
+
+  .cake1 {
+    width: 300px;
+    height: 375px;
+    left: 15px;
+    bottom: 15px;
+  }
+
+  .profile-sec {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .profile-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about,
+  .vision-mission-section {
+    grid-column: auto;
+    grid-row: auto;
+    justify-self: start;
+    align-self: start;
+  }
+  
+  .m-section {
+    padding: 30px 20px;
+  }
+
+  .m-section h1 {
+    margin-top: 100px;
+    font-size: 150%;
+    margin-left: 20px;
+  }
+
+  .form-container {
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .form-group {
+    flex-wrap: wrap;
+  }
+
+  .form-group label {
+    width: 100%;
+    margin-bottom: 5px;
+    padding-top: 0;
+  }
+
+  .form-group span {
+    display: none;
+  }
+
+  .form-group input[type="text"],
+  .form-group input[type="date"],
+  .form-group textarea {
+    width: 100%;
+  }
+
+  .radio-group {
+    width: 100%;
+  }
+
+  .output-box {
+    min-height: auto;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE (480px ke bawah)
+   ======================================== */
+@media (max-width: 480px) {
+ .logo {
+   display: none;
+  }
+  .navbar {
+    padding: 10px 15px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .menu a {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .homepage {
+    height: 300px;
+  }
+
+  .img-box {
+    padding-top: 0px;
+  }
+
+  .img-box h2 {
+    font-size: 0.9rem;
+    margin-top: 120px;
+    border-right: 2px solid #945034;
+  }
+
+  .cake1 {
+    width: 200px;
+    height: 250px;
+    left: 10px;
+    bottom: 0px;
+  }
+
+  .profile-content {
+  
+    top: 70px;
+  }
+  .profile-sec {
+    padding: 20px 15px;
+    padding-top: 40px;
+  }
+
+  .profile-sec h1 {
+    font-size: 170%;
+    margin-left: 0;
+    top: 75px;
+  }
+
+  .profile-sec h2 {
+    font-size: 16px;
+  }
+
+  .about h2,
+  .vision-mission h2 {
+    font-size: 16px;
+  }
+
+  .about,
+  .vision-mission {
+    padding: 10px;
+    margin-top: 15px;
+  }
+
+  .m-section {
+    padding: 20px 15px;
+  }
+
+  .m-section h1 {
+    
+    font-size: 120%;
+    margin-left: 0;
+    margin-bottom: 20px;
+  }
+
+  .form-container {
+    padding: 0 15px;
+    gap: 15px;
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .submit-btn {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .output-box {
+    
+    padding: 15px;
+  }
+
+  .output-box p {
+    
+    font-size: 12px;
+  }
+}
+.output-header {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #945034;
+  margin-bottom: 15px;
+}
+.footer {
+  background-color: #945034; 
+  color: white;
+  padding: 40px 20px;
+  margin-top: 50px;
+  margin-left: 0; 
+  margin-right: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Kolom footer */
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-column h3 {
+  color: #FFDDAB;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #f2f2f2;
+  line-height: 1.8;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #4A90E2;
+}
+
+/* Social media icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  background-color: #34495e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #4A90E2;
+  transform: translateY(-3px);
+}
+
+/* Copyright section */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #FF4646;
+  color: #f2f2f2;
+  font-size: 0.9rem;
+}
